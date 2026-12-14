@@ -1,4 +1,4 @@
-CREATE TABLE IF NOT EXISTS gst_data (
+CREATE TABLE gst_data (
     gstin varchar(15) PRIMARY KEY,
     legal_name text,
     trade_name text,
