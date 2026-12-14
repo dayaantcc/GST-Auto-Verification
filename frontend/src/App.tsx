@@ -33,7 +33,7 @@ export default function App() {
         <h2 id="verification">GST verification</h2>
         <label htmlFor="gstin">GSTIN</label>
         <input id="gstin" value={gstin} maxLength={15} spellCheck={false}
-          placeholder="24AAAGM0289C1ZP" autoComplete="off"
+          placeholder="24AAAGM0289C1ZP" autoComplete="on"
           aria-invalid={Boolean(problem)} aria-describedby="hint feedback"
           onChange={event => setGstin(event.target.value.trim().toUpperCase())} />
         <small id="hint">Enter all 15 characters to verify automatically.</small>
